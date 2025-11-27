@@ -1,0 +1,22 @@
+# Ignore system files and logs
+.DS_Store
+Thumbs.db
+
+# Node / package manager
+node_modules/
+npm-debug.log
+package-lock.json
+
+# OS / IDE files
+.vscode/
+.env
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows image file caches
+ehthumbs.db
+
+# Misc
+*.log
